@@ -9,9 +9,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&height=36&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E7%83%AD%E8%A1%B7%E5%85%89%E5%AD%A6%E6%84%9F+UI%E3%80%81MCP+%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=680&height=36&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E7%83%AD%E8%A1%B7%E5%85%89%E5%AD%A6%E6%84%9F+UI%E3%80%81MCP+%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
-  <img alt="动态标语" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&height=36&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E7%83%AD%E8%A1%B7%E5%85%89%E5%AD%A6%E6%84%9F+UI%E3%80%81MCP+%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&height=34&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E5%85%89%E5%AD%A6%E6%84%9F+UI+%C2%B7+MCP+%E6%9C%8D%E5%8A%A1+%C2%B7+%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=760&height=34&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E5%85%89%E5%AD%A6%E6%84%9F+UI+%C2%B7+MCP+%E6%9C%8D%E5%8A%A1+%C2%B7+%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
+  <img alt="动态标语" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&height=34&lines=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89+%C2%B7+NLP+%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81;%E6%89%93%E9%80%A0%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%E7%9A%84+AI+%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E4%BD%9C%E6%B5%81;%E5%85%89%E5%AD%A6%E6%84%9F+UI+%C2%B7+MCP+%E6%9C%8D%E5%8A%A1+%C2%B7+%E5%BC%80%E5%8F%91%E8%80%85%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7" />
 </picture>
 
 [English](README.md) · **简体中文**
@@ -25,13 +25,15 @@
 ```yaml
 name: Yuxuano
 focus:
-  - 深度学习与模型实践（PyTorch · 计算机视觉 · NLP · 多模态）
-  - 本地优先（Local-First）AI 应用与智能体开发工具
-  - 光学质感桌面 UI、浏览器扩展与开发者效率套件
-building: vispack — 面向多模态与 GUI Agent 的视觉上下文压缩器 & MCP 服务
+  - 深度学习与实践（PyTorch · CV · NLP · 多模态）
+  - 本地优先（Local-First）AI 应用与智能体工具
+  - 光学质感桌面 UI 与浏览器扩展
+building:
+  project: vispack
+  goal: 面向多模态与 GUI Agent 的视觉上下文压缩器 & MCP 服务
 principles:
   - 默认本地运行、尊重隐私与零门槛开箱即用
-  - 兼顾干净的工程实现与克制的光学 / 像素美学
+  - 兼顾干净工程实现与克制的光学 / 像素美学
 ```
 
 ---
@@ -108,9 +110,9 @@ principles:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=dark&perline=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=light&perline=12" />
-  <img alt="核心技术栈" src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=dark&perline=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=light&perline=6" />
+  <img alt="核心技术栈" src="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=dark&perline=6" />
 </picture>
 
 <br /><br />

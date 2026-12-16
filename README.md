@@ -9,9 +9,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&height=36&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+Multimodal;Building+Local-First+AI+Tools+%26+Agentic+Workflows;Crafting+Optical+UIs%2C+MCP+Servers+%26+Developer+Utilities" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=680&height=36&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+Multimodal;Building+Local-First+AI+Tools+%26+Agentic+Workflows;Crafting+Optical+UIs%2C+MCP+Servers+%26+Developer+Utilities" />
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&height=36&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+Multimodal;Building+Local-First+AI+Tools+%26+Agentic+Workflows;Crafting+Optical+UIs%2C+MCP+Servers+%26+Developer+Utilities" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&height=34&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+VLM;Building+Local-First+AI+Tools+%26+Agentic+Systems;Optical+UIs+%C2%B7+MCP+Servers+%C2%B7+Developer+Tooling" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=6D28D9&center=true&vCenter=true&width=760&height=34&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+VLM;Building+Local-First+AI+Tools+%26+Agentic+Systems;Optical+UIs+%C2%B7+MCP+Servers+%C2%B7+Developer+Tooling" />
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&height=34&lines=Deep+Learning+%C2%B7+Computer+Vision+%C2%B7+NLP+%26+VLM;Building+Local-First+AI+Tools+%26+Agentic+Systems;Optical+UIs+%C2%B7+MCP+Servers+%C2%B7+Developer+Tooling" />
 </picture>
 
 **English** · [简体中文](README.zh-CN.md)
@@ -25,13 +25,15 @@
 ```yaml
 name: Yuxuano
 focus:
-  - Deep Learning (PyTorch · Computer Vision · NLP · Multimodal)
-  - Local-First AI Applications & Agentic Developer Tools
-  - Optical UI Craft, Desktop Overlays & Browser Extensions
-building: vispack — Visual Context Compressor & MCP Server for Multimodal / GUI Agents
+  - Deep Learning (PyTorch · CV · NLP · Multimodal)
+  - Local-First AI Tools & Agentic Workflows
+  - Optical Desktop UIs & Browser Extensions
+building:
+  project: vispack
+  goal: Visual Context Compressor & MCP Server for GUI Agents
 principles:
   - Local-first & privacy-preserving by default
-  - Clean engineering meets subtle optical & pixel aesthetics
+  - Clean engineering with subtle optical & pixel craft
 ```
 
 ---
@@ -108,9 +110,9 @@ principles:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=dark&perline=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=light&perline=12" />
-  <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,cpp,ts,react,nodejs,fastapi,mysql,git,linux&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=dark&perline=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=light&perline=6" />
+  <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn%2Ccpp%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cmysql%2Cgit%2Clinux&theme=dark&perline=6" />
 </picture>
 
 <br /><br />

@@ -24,13 +24,12 @@
 
 ```yaml
 name: Yuxuano
+education: 西华大学 · 智能科学与技术
+role: AI 创新实验室负责人（计算机与软件工程学院）
 focus:
   - 深度学习与实践（PyTorch · CV · NLP · 多模态）
   - 本地优先（Local-First）AI 应用与智能体工具
   - 光学质感桌面 UI 与浏览器扩展
-building:
-  project: vispack
-  goal: 面向多模态与 GUI Agent 的视觉上下文压缩器 & MCP 服务
 principles:
   - 默认本地运行、尊重隐私与零门槛开箱即用
   - 兼顾干净工程实现与克制的光学 / 像素美学
@@ -42,6 +41,20 @@ principles:
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Xiayuxuann/vispack"><strong>👁️ vispack</strong></a>
+      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-10b981?style=flat-square" alt="MIT" align="absmiddle" />
+      <br />
+      <sub><strong>多模态视觉上下文压缩器 &amp; MCP Server</strong> — 面向多模态与 GUI Agent。</sub>
+      <br /><br />
+      <sub>
+        • 纯 CPU 将真实网页与 GUI 轨迹视觉 Token 降低 <strong>49–86%</strong>（仅需 <code>NumPy + Pillow</code>）<br />
+        • CV 语义分割、Set-of-Mark 锚点、2D ROI 拼包与 <code>vispack diff</code> 差分<br />
+        • 100% 精准双向像素坐标映射 · Python 库 / CLI / MCP / Skill
+      </sub>
+      <br /><br />
+      <code>Python</code> <code>MCP</code> <code>Multimodal</code> <code>Set-of-Mark</code> <code>CV</code>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Xiayuxuann/CutScript"><strong>✂️ CutScript</strong></a>
       &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-7c3aed?style=flat-square" alt="MIT" align="absmiddle" />
@@ -55,20 +68,6 @@ principles:
       </sub>
       <br /><br />
       <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>TypeScript</code> <code>FFmpeg</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Xiayuxuann/TermKeep"><strong>🔖 TermKeep</strong></a>
-      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-0ea5e9?style=flat-square" alt="MIT" align="absmiddle" />
-      <br />
-      <sub><strong>专有名词友好中英翻译器</strong> — Chrome/Edge 双语扩展 + Windows 桌面划词 <code>.exe</code>。</sub>
-      <br /><br />
-      <sub>
-        • 内置 130+ AI 与开发专有名词词库，保留原词并悬停弹出释义卡<br />
-        • 支持网页双语对照/译文切换与 Windows 全局快捷键划词<br />
-        • 免费多路引擎 + 本地/云端大模型混合调度，自动容错回退
-      </sub>
-      <br /><br />
-      <code>Python</code> <code>MV3 Extension</code> <code>JavaScript</code> <code>LLM Hybrid</code>
     </td>
   </tr>
   <tr>
@@ -87,18 +86,18 @@ principles:
       <code>WebView2</code> <code>Node.js</code> <code>C# / .NET</code> <code>Optical FX</code>
     </td>
     <td width="50%" valign="top">
-      <strong>👁️ vispack</strong>
-      &nbsp;<img src="https://img.shields.io/badge/%E5%BC%80%E5%8F%91%E4%B8%AD-WIP-f59e0b?style=flat-square" alt="WIP" align="absmiddle" />
+      <a href="https://github.com/Xiayuxuann/TermKeep"><strong>🔖 TermKeep</strong></a>
+      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-0ea5e9?style=flat-square" alt="MIT" align="absmiddle" />
       <br />
-      <sub><strong>多模态视觉上下文压缩器 &amp; MCP 服务</strong> — 面向多模态与 GUI Agent。</sub>
+      <sub><strong>专有名词友好中英翻译器</strong> — Chrome/Edge 双语扩展 + Windows 桌面划词 <code>.exe</code>。</sub>
       <br /><br />
       <sub>
-        • 在保持 UI 定位精度的前提下，降低 70–90% 视觉 Token 消耗<br />
-        • 结合 Set-of-Mark 区域压缩与可选本地 OCR 管线<br />
-        • 同时提供 CLI 与 MCP Server，无缝接入智能体工作流
+        • 内置 130+ AI 与开发专有名词词库，保留原词并悬停弹出释义卡<br />
+        • 支持网页双语对照/译文切换与 Windows 全局快捷键划词<br />
+        • 免费多路引擎 + 本地/云端大模型混合调度，自动容错回退
       </sub>
       <br /><br />
-      <code>Python</code> <code>MCP</code> <code>Multimodal</code> <code>Set-of-Mark</code> <code>OCR</code>
+      <code>Python</code> <code>MV3 Extension</code> <code>JavaScript</code> <code>LLM Hybrid</code>
     </td>
   </tr>
 </table>

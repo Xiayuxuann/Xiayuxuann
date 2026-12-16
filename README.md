@@ -24,13 +24,12 @@
 
 ```yaml
 name: Yuxuano
+education: Xihua University · Intelligent Science & Tech
+role: Lead, AI Innovation Lab (CS & Software Engineering)
 focus:
   - Deep Learning (PyTorch · CV · NLP · Multimodal)
   - Local-First AI Tools & Agentic Workflows
   - Optical Desktop UIs & Browser Extensions
-building:
-  project: vispack
-  goal: Visual Context Compressor & MCP Server for GUI Agents
 principles:
   - Local-first & privacy-preserving by default
   - Clean engineering with subtle optical & pixel craft
@@ -42,6 +41,20 @@ principles:
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Xiayuxuann/vispack"><strong>👁️ vispack</strong></a>
+      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-10b981?style=flat-square" alt="MIT" align="absmiddle" />
+      <br />
+      <sub><strong>Visual Context Compressor &amp; MCP Server</strong> — Built for Multimodal &amp; GUI Agents.</sub>
+      <br /><br />
+      <sub>
+        • Cuts vision tokens by <strong>49–86%</strong> on CPU (<code>NumPy + Pillow</code> only)<br />
+        • Set-of-Mark grounding, query-aware 2D ROI atlas &amp; <code>vispack diff</code><br />
+        • Exact bidirectional click coordinates · Library, CLI, MCP &amp; Skill
+      </sub>
+      <br /><br />
+      <code>Python</code> <code>MCP</code> <code>Multimodal</code> <code>Set-of-Mark</code> <code>CV</code>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Xiayuxuann/CutScript"><strong>✂️ CutScript</strong></a>
       &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-7c3aed?style=flat-square" alt="MIT" align="absmiddle" />
@@ -55,20 +68,6 @@ principles:
       </sub>
       <br /><br />
       <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>TypeScript</code> <code>FFmpeg</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Xiayuxuann/TermKeep"><strong>🔖 TermKeep</strong></a>
-      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-0ea5e9?style=flat-square" alt="MIT" align="absmiddle" />
-      <br />
-      <sub><strong>Proper-Noun-Friendly EN↔ZH Translator</strong> — Browser extension + Windows desktop <code>.exe</code>.</sub>
-      <br /><br />
-      <sub>
-        • Preserves 130+ AI &amp; dev terms with hover definition cards<br />
-        • Chrome/Edge MV3 full-page bilingual &amp; system-wide hotkey popup<br />
-        • Hybrid Free + Local/Cloud LLM engine with instant fallback
-      </sub>
-      <br /><br />
-      <code>Python</code> <code>MV3 Extension</code> <code>JavaScript</code> <code>LLM Hybrid</code>
     </td>
   </tr>
   <tr>
@@ -87,18 +86,18 @@ principles:
       <code>WebView2</code> <code>Node.js</code> <code>C# / .NET</code> <code>Optical FX</code>
     </td>
     <td width="50%" valign="top">
-      <strong>👁️ vispack</strong>
-      &nbsp;<img src="https://img.shields.io/badge/Building-WIP-f59e0b?style=flat-square" alt="WIP" align="absmiddle" />
+      <a href="https://github.com/Xiayuxuann/TermKeep"><strong>🔖 TermKeep</strong></a>
+      &nbsp;<img src="https://img.shields.io/badge/Open_Source-MIT-0ea5e9?style=flat-square" alt="MIT" align="absmiddle" />
       <br />
-      <sub><strong>Visual Context Compressor &amp; MCP Server</strong> — Built for Multimodal &amp; GUI Agents.</sub>
+      <sub><strong>Proper-Noun-Friendly EN↔ZH Translator</strong> — Browser extension + Windows desktop <code>.exe</code>.</sub>
       <br /><br />
       <sub>
-        • Cuts VLM vision token usage by 70–90% while preserving UI grounding<br />
-        • Set-of-Mark region packing + optional OCR pipelines<br />
-        • Dual CLI &amp; MCP server interface for agentic workflows
+        • Preserves 130+ AI &amp; dev terms with hover definition cards<br />
+        • Chrome/Edge MV3 full-page bilingual &amp; system-wide hotkey popup<br />
+        • Hybrid Free + Local/Cloud LLM engine with instant fallback
       </sub>
       <br /><br />
-      <code>Python</code> <code>MCP</code> <code>Multimodal</code> <code>Set-of-Mark</code> <code>OCR</code>
+      <code>Python</code> <code>MV3 Extension</code> <code>JavaScript</code> <code>LLM Hybrid</code>
     </td>
   </tr>
 </table>

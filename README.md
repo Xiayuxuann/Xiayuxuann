@@ -25,7 +25,6 @@
 ```yaml
 name: Yuxuano
 education: Xihua University · Intelligent Science & Tech
-role: Lead, AI Innovation Lab (CS & Software Engineering)
 focus:
   - Deep Learning (PyTorch · CV · NLP · Multimodal)
   - Local-First AI Tools & Agentic Workflows

@@ -25,7 +25,6 @@
 ```yaml
 name: Yuxuano
 education: 西华大学 · 智能科学与技术
-role: AI 创新实验室负责人（计算机与软件工程学院）
 focus:
   - 深度学习与实践（PyTorch · CV · NLP · 多模态）
   - 本地优先（Local-First）AI 应用与智能体工具
